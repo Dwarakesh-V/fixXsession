@@ -1,0 +1,7 @@
+#!/bin/bash
+
+pkill -KILL -u $USER -f "xfwm4"
+rm -rf ~/.cache/sessions/*
+rm -f ~/.Xauthority ~/.xsession-errors ~/.xsession-errors.old
+sudo rm -f /tmp/.X*-lock
+sudo rm -f /tmp/.X11-unix/X*
